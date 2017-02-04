@@ -9,6 +9,8 @@ Skripte für die Erstellung aller SQL Tabellen:
   `created_at` date NOT NULL
 ) `
 
+=> Die Tabelle carts umfasst alle Produkte die gerade auf dem Einkaufszettel stehen.
+
 
 `CREATE TABLE `productbuttons` (
   `id` int(11) NOT NULL,
@@ -18,6 +20,7 @@ Skripte für die Erstellung aller SQL Tabellen:
   `created_at` date NOT NULL
 ) `
 
+=> Die Tabelle Productbuttons ist eine Zuordnung von den Senderids zu den Productids
 `
 CREATE TABLE `products` (
   `id` int(11) NOT NULL,
@@ -27,6 +30,8 @@ CREATE TABLE `products` (
   `created_at` date NOT NULL
 )`
 
+=> Die Tabelle Produkte umfasst alle Produkte, die der Nutzer eingetragen hat
+
 `
 CREATE TABLE `senders` (
   `id` int(11) NOT NULL,
@@ -35,3 +40,5 @@ CREATE TABLE `senders` (
   `updated_at` date NOT NULL,
   `comment` varchar(600) NOT NULL
 ) `
+
+=> Die Tabelle senders umfasst alle Buttons, die registriert sind
