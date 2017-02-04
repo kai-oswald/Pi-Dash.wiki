@@ -6,6 +6,7 @@
 
 ***
 - GET /api/cart Get current cart
+- POST /api/cart/senderid Will be called if a senderbutton is pushed. Adds a new entry to the cart or counts the counter about 1
 
 ***
 - GET /api/orders Get all orders
@@ -15,7 +16,8 @@
 - DELETE /api/orders/1 delete order with id=1
 
 ***
-- POST /api/sender on button click; if sender is not registered it will be added to database
+- POST /api/sender adds a dashbutton to the database (macaddress and comment needed)
+- GET /api/sender get all dashbuttons from the database
 
 ***
 - GET /api/config/1 Get config for sender 1
