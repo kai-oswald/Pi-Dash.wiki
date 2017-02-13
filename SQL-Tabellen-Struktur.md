@@ -48,6 +48,8 @@ CREATE TABLE IF NOT EXISTS `senders` (
 => Die Tabelle senders umfasst alle Buttons, die registriert sind
 
 
+```
+
 -- phpMyAdmin SQL Dump
 -- version 4.4.12
 -- http://www.phpmyadmin.net
@@ -175,3 +177,5 @@ ALTER TABLE `products`
 --
 ALTER TABLE `senders`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+```
