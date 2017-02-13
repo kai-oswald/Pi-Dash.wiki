@@ -1,13 +1,13 @@
 Skripte für die Erstellung aller SQL Tabellen:
 
 ```
-CREATE TABLE `carts` (
+CREATE TABLE IF NOT EXISTS `carts` (
   `id` int(11) NOT NULL,
   `productid` int(11) NOT NULL,
-  `counter` int(11) NOT NULL,
+  `quantity` int(11) NOT NULL,
   `updated_at` date NOT NULL,
   `created_at` date NOT NULL
-)
+) 
 ```
 
 => Die Tabelle carts umfasst alle Produkte die gerade auf dem Einkaufszettel stehen.
@@ -36,13 +36,12 @@ CREATE TABLE `products` (
 => Die Tabelle Produkte umfasst alle Produkte, die der Nutzer eingetragen hat
 
 ```
-CREATE TABLE `senders` (
+CREATE TABLE IF NOT EXISTS `senders` (
   `id` int(11) NOT NULL,
-  `macaddress` varchar(16) NOT NULL,
   `created_at` date DEFAULT NULL,
   `updated_at` date NOT NULL,
   `comment` varchar(600) NOT NULL
-)
+) 
 ```
 
 => Die Tabelle senders umfasst alle Buttons, die registriert sind
