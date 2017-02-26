@@ -22,7 +22,11 @@ while True:
         data = {'senderid': recvdata[:1]}
         headers = {'Content-type': 'application/json', 'Accept': 'text/plain'}
         r = requests.post(url, data=json.dumps(data), headers=headers)
-        print r.text
+        if r.status_code == 200:
+                print "Success"
+        else:
+                print "Error"
 conn.close()
+
 
 ```
