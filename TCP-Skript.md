@@ -1,7 +1,6 @@
 Bisheriges TCP Server Skript
 
 ```
-
 #!/usr/bin/python
 
 import socket
@@ -30,9 +29,13 @@ while 1:
                 data = {'senderid':recvdata[:1]} #enter correct body
                 url = "http://localhost/api/cart" #enter correct URL!
                 headers = {'Content-type': 'application/json', 'Accept': 'text/plain'}
-                r = requests.post(url, data=json.dumps(data), headers=headers)
-                print r.text
-                conn.send("200")
+                r = requests.post(url, data=json.dumps(data), headers=headers, timeout=10)
+                if r.status_code == 200:
+                        conn.send("200")
+                        print "Success"
+                else:
+                        conn.send(str(r.status_code))
+                        print "Error:", r.status_code
 conn.close()
 
 
