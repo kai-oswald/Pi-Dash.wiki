@@ -1,5 +1,5 @@
 UDP Skript für das öffnen des Sockets:
-```
+```python
 #!/usr/bin/python
 import socket
 import requests
