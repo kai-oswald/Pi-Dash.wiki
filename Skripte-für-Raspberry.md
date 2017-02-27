@@ -1,6 +1,7 @@
 # UDP Skript:
 
-``` #!/usr/bin/python
+``` python
+#!/usr/bin/python
 import subprocess
 import socket
 import MySQLdb
@@ -37,7 +38,7 @@ while True:
 
 # Interfaces: 
 
-```
+```bash
 # Localhost
 auto lo
 iface lo inet loopback
@@ -72,7 +73,7 @@ up service dnsmasq restart
 
 # Nginx Config
 
-```
+```bash
 server {
     listen 80;
     server_name 127.0.0.1;
@@ -102,7 +103,7 @@ server {
 
 # Hostapd:
 
-```
+```bash
 interface=wlan0
 #driver=rtl8192cu
 
@@ -126,7 +127,7 @@ wpa_passphrase=testwlan
 # WLAN Skript Treiber:
 Quelle: https://gist.github.com/kmonsoor/59c47d05d8c6cb397c15cd5eba7909e8
 
-```
+```bash
 #!/bin/bash
 set -e
 
