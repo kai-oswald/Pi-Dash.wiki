@@ -1,4 +1,4 @@
-```
+```sql
 
 -- phpMyAdmin SQL Dump
 -- version 4.4.12
