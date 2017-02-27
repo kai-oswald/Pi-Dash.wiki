@@ -1,6 +1,6 @@
 Bisheriges TCP Server Skript
 
-```
+```python
 #!/usr/bin/python
 
 import socket
