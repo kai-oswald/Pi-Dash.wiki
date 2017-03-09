@@ -1,1 +1,1 @@
-![](https://cloud.tranos.de/f/758a286847/?raw=1)
+![](https://img.tranos.de/images/2017/03/09/20170114_180749.jpg)
