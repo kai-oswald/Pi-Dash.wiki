@@ -1,1 +1,0 @@
-![](https://img.tranos.de/images/2017/03/09/20170114_180749.jpg)
